@@ -136,7 +136,7 @@ const FooterCTA = () => {
               </p>
 
             </div>
-            <Link href="https://nerdtech.in" target="_blank" className="text-[9px] text-white font-black uppercase tracking-[0.3em] hover:text-brand-500 transition-colors">
+            <Link href="https://www.nerdtechsoftwares.com" target="_blank" className="text-[9px] text-white font-black uppercase tracking-[0.3em] hover:text-brand-500 transition-colors">
               designed with ❤️ by nerdtech
             </Link>
           </div>
