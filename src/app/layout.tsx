@@ -1,57 +1,85 @@
-import type { Metadata } from "next";
-import { Outfit, Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Archivo, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
-import heroImg from "@/assets/factory-actual.jpg";
+import factory from "@/assets/factory-actual.jpg";
+import logo from "@/assets/logo.png";
+import { SiteHeader, SiteFooter } from "@/components/chrome";
+import { SITE, biz, products, jsonLd } from "@/lib/site";
 
-import SchemaMarkup from "@/components/SchemaMarkup";
-
-const outfit = Outfit({
-  variable: "--font-outfit",
-  subsets: ["latin"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
+const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
+const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "NK Plastics | Recycled Plastic Granules (LDPE/HDPE) & Grinding Solutions",
-  description: "Leading manufacturer and trader of high-purity recycled plastic granules (LDPE, HDPE) based in Ahmednagar, Maharashtra. Specialized in industrial polymer recycling, grinding, and sustainable material supply since 2005.",
-  keywords: [
-    "recycled plastic granules", 
-    "LDPE granules manufacturer", 
-    "HDPE granules production", 
-    "plastic grinding services", 
-    "polymer trading Maharashtra", 
-    "industrial plastic recycling", 
-    "NK Plastics Ahmednagar", 
-    "sustainable plastic waste management"
-  ],
-  authors: [{ name: "NK Plastics Team" }],
+  metadataBase: new URL(SITE),
+  title: {
+    default: "NK Plastics | Recycled LDPE, HDPE & PP Granules, Ahmednagar",
+    template: "%s | NK Plastics",
+  },
+  description:
+    "Recycled LDPE, HDPE & PP granules and PP, HDPE & ABS grinding from MIDC Supa, Ahmednagar. We also buy industrial plastic scrap. Since 2005.",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "NK Plastics | Premium Recycled Polymer Solutions",
-    description: "High-purity recycled LDPE/HDPE granules and precision grinding services for industrial manufacturing. Join our sustainable supply chain.",
-    url: "https://nkplastic.in",
     siteName: "NK Plastics",
-    images: [{ url: heroImg.src }],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
+    images: [{ url: factory.src, width: factory.width, height: factory.height, alt: "NK Plastics storage sheds, MIDC Supa" }],
+  },
+  twitter: { card: "summary_large_image" },
+  formatDetection: { telephone: true },
+};
+
+export const viewport: Viewport = { themeColor: "#f3f1ea" };
+
+const business = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${SITE}/#business`,
+  name: biz.name,
+  description: "Recycled plastic granules (LDPE, HDPE, PP), plastic grinding and scrap trading.",
+  url: SITE,
+  logo: `${SITE}${logo.src}`,
+  image: `${SITE}${factory.src}`,
+  telephone: biz.phone,
+  email: biz.email,
+  foundingDate: String(biz.since),
+  taxID: biz.gstin,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: biz.street,
+    addressLocality: biz.city,
+    addressRegion: biz.region,
+    postalCode: biz.pin,
+    addressCountry: "IN",
+  },
+  hasMap: biz.mapUrl,
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:00",
+    closes: "18:00",
+  },
+  areaServed: { "@type": "State", name: "Maharashtra" },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Recycled plastic materials",
+    itemListElement: products.map((p) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Product", name: p.name, url: `${SITE}/products/${p.slug}` },
+    })),
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
-      <body
-        className={`${outfit.variable} ${inter.variable} antialiased selection:bg-brand-500/20 selection:text-brand-950`}
-      >
-        <SchemaMarkup />
-        {children}
+    <html lang="en-IN" className={`${archivo.variable} ${plexMono.variable}`}>
+      <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-ink focus:p-3 focus:text-paper">
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );

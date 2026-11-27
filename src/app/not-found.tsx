@@ -1,47 +1,19 @@
-"use client";
-
 import Link from "next/link";
-import { MoveLeft, AlertTriangle } from "lucide-react";
-import { motion } from "framer-motion";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { title: "Page not found", robots: { index: false } };
 
 export default function NotFound() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background p-6">
-      <div className="max-w-md w-full text-center">
-        <motion.div
-           initial={{ opacity: 0, scale: 0.9 }}
-           animate={{ opacity: 1, scale: 1 }}
-           className="w-20 h-20 bg-primary/10 rounded-3xl flex items-center justify-center text-primary mx-auto mb-8"
-        >
-          <AlertTriangle size={40} />
-        </motion.div>
-        
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1 }}
-        >
-          <h1 className="text-6xl md:text-7xl font-bold text-foreground mb-4 tabular-nums">404</h1>
-          <h2 className="text-2xl font-bold text-foreground mb-4">Material Not Found</h2>
-          <p className="text-muted-foreground mb-10 leading-relaxed">
-            The processing route you requested doesn't exist or has been relocated in our manufacturing chain.
-          </p>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-        >
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-3.5 rounded-xl font-bold hover:brightness-110 transition-all group"
-          >
-            <MoveLeft size={20} className="group-hover:-translate-x-1 transition-transform" />
-            Return to Operations
-          </Link>
-        </motion.div>
+    <section className="wrap py-24 md:py-32">
+      <p className="label">Error 404</p>
+      <h1 className="mt-5 text-5xl md:text-6xl">This page isn&rsquo;t here.</h1>
+      <p className="mt-6 max-w-xl text-lg text-ink-2">It may have moved when we rebuilt the site. Try one of these instead.</p>
+      <div className="mt-8 flex flex-wrap gap-3">
+        <Link href="/" className="btn border-leaf bg-leaf text-paper hover:border-ink hover:bg-ink">Home</Link>
+        <Link href="/#materials" className="btn hover:bg-ink hover:text-paper">Materials</Link>
+        <Link href="/contact" className="btn hover:bg-ink hover:text-paper">Contact</Link>
       </div>
-    </div>
+    </section>
   );
 }
