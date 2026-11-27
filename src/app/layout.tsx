@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   formatDetection: { telephone: true },
 };
 
-export const viewport: Viewport = { themeColor: "#f3f1ea" };
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 const business = {
   "@context": "https://schema.org",
