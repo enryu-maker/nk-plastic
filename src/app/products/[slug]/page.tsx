@@ -68,7 +68,7 @@ export default async function ProductPage({ params }: Props) {
             ["Form", p.kind === "Granules" ? "Extruded granules" : "Ground flakes"],
             ["Made from", p.source],
             ["Sample", "Available on request"],
-            ["Despatch", "MIDC Supa, Ahmednagar"],
+            ["Despatch", "MIDC Supa, Ahilyanagar"],
           ].map(([k, v]) => (
             <div key={k} className="grid grid-cols-[7rem_1fr] gap-4 border-b border-rule py-3">
               <dt className="label pt-0.5">{k}</dt>

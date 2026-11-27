@@ -3,7 +3,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import { biz } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact Us — MIDC Supa, Ahmednagar",
+  title: "Contact Us — MIDC Supa, Ahilyanagar",
   description: `Call ${biz.phoneDisplay} or WhatsApp NK Plastics for recycled granule and grinding prices. Unit at ${biz.street}, ${biz.city} ${biz.pin}.`,
   alternates: { canonical: "/contact" },
 };

@@ -9,12 +9,12 @@ export const biz = {
   email: "contact@nkplastic.in",
   gstin: "27ALWPK8344G1ZH",
   street: "Plot No. C-79 / D-101, MIDC Supa, Tal. Parner",
-  city: "Ahmednagar",
+  city: "Ahilyanagar",
   region: "Maharashtra",
   pin: "414301",
   hours: "Mon–Sat, 9:00 am – 6:00 pm",
   mapUrl:
-    "https://www.google.com/maps/search/?api=1&query=NK+Plastics+MIDC+Supa+Parner+Ahmednagar",
+    "https://www.google.com/maps/search/?api=1&query=NK+Plastics+MIDC+Supa+Parner+Ahilyanagar",
 };
 
 export type Product = {
@@ -37,9 +37,9 @@ export const products: Product[] = [
     short: "LDPE",
     name: "Recycled LDPE granules",
     kind: "Granules",
-    title: "Recycled LDPE Granules Supplier, Ahmednagar",
+    title: "Recycled LDPE Granules Supplier, Ahilyanagar",
     description:
-      "Recycled LDPE granules from NK Plastics, MIDC Supa, Ahmednagar. Made from sorted post-industrial film scrap for blown film, liners and bags. Ask for a sample and price.",
+      "Recycled LDPE granules from NK Plastics, MIDC Supa, Ahilyanagar. Made from sorted post-industrial film scrap for blown film, liners and bags. Ask for a sample and price.",
     intro:
       "Low-density polyethylene granules made from sorted post-industrial film and bag scrap. Soft, flexible material that runs well on blown-film lines.",
     source: "LDPE film offcuts, liners and bag scrap, sorted by colour before extrusion.",
@@ -53,7 +53,7 @@ export const products: Product[] = [
     kind: "Granules",
     title: "Recycled HDPE Granules Supplier, Maharashtra",
     description:
-      "Recycled HDPE granules for pipe, blow moulding and crates. Supplied from our unit in MIDC Supa, Ahmednagar, with GST invoice. Request a sample and quote.",
+      "Recycled HDPE granules for pipe, blow moulding and crates. Supplied from our unit in MIDC Supa, Ahilyanagar, with GST invoice. Request a sample and quote.",
     intro:
       "High-density polyethylene granules from rigid HDPE scrap. Stiffer and stronger than LDPE, used where the finished part has to hold its shape.",
     source: "Rigid HDPE scrap such as drums, cans, crates and pipe offcuts.",
@@ -65,9 +65,9 @@ export const products: Product[] = [
     short: "PP",
     name: "Recycled PP granules",
     kind: "Granules",
-    title: "Recycled PP Granules Supplier, Ahmednagar",
+    title: "Recycled PP Granules Supplier, Ahilyanagar",
     description:
-      "Recycled polypropylene (PP) granules for injection moulding, raffia and household products. NK Plastics, MIDC Supa, Ahmednagar. Get a quote on WhatsApp.",
+      "Recycled polypropylene (PP) granules for injection moulding, raffia and household products. NK Plastics, MIDC Supa, Ahilyanagar. Get a quote on WhatsApp.",
     intro:
       "Polypropylene granules for moulders who need a tough, light material with good heat resistance at a lower cost than virgin resin.",
     source: "PP moulding rejects, woven-sack scrap and rigid PP articles.",
@@ -81,7 +81,7 @@ export const products: Product[] = [
     kind: "Regrind",
     title: "PP Grinding / PP Regrind Supplier, Maharashtra",
     description:
-      "PP grinding (regrind) sorted by colour and ground to size for injection moulding and granulation. Bulk supply from MIDC Supa, Ahmednagar.",
+      "PP grinding (regrind) sorted by colour and ground to size for injection moulding and granulation. Bulk supply from MIDC Supa, Ahilyanagar.",
     intro:
       "Ground polypropylene flakes, sorted and sized for moulders who blend regrind into their feed, or for granulators.",
     source: "Rigid PP articles and moulding rejects, ground after sorting.",
@@ -95,7 +95,7 @@ export const products: Product[] = [
     kind: "Regrind",
     title: "HDPE Grinding / HDPE Regrind Supplier, Maharashtra",
     description:
-      "HDPE grinding (regrind) for pipe, drum and bin makers. Sorted by colour, bulk loads from NK Plastics, MIDC Supa, Ahmednagar.",
+      "HDPE grinding (regrind) for pipe, drum and bin makers. Sorted by colour, bulk loads from NK Plastics, MIDC Supa, Ahilyanagar.",
     intro:
       "Ground HDPE flakes for pipe, drum and bin manufacturers, and for granulators who want clean, sorted feed.",
     source: "HDPE drums, cans, crates and pipe offcuts, ground after sorting.",
@@ -109,7 +109,7 @@ export const products: Product[] = [
     kind: "Regrind",
     title: "ABS Grinding / ABS Regrind Supplier, Maharashtra",
     description:
-      "ABS grinding (regrind) from electronic housings and moulding rejects, for injection moulders. Supplied from MIDC Supa, Ahmednagar.",
+      "ABS grinding (regrind) from electronic housings and moulding rejects, for injection moulders. Supplied from MIDC Supa, Ahilyanagar.",
     intro:
       "Ground ABS for injection moulders making rigid parts with a good surface finish. ABS carries resin code 7 (other plastics).",
     source: "ABS housings and moulding rejects, ground after sorting.",

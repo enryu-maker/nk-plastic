@@ -1,22 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, IBM_Plex_Mono } from "next/font/google";
+import { Plus_Jakarta_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import factory from "@/assets/factory-actual.jpg";
 import logo from "@/assets/logo.png";
 import { SiteHeader, SiteFooter } from "@/components/chrome";
 import { SITE, biz, products, jsonLd } from "@/lib/site";
 
-const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
+const sans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-sans-face", display: "swap" });
 const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex-mono", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: {
-    default: "NK Plastics | Recycled LDPE, HDPE & PP Granules, Ahmednagar",
+    default: "NK Plastics | Recycled LDPE, HDPE & PP Granules, Ahilyanagar",
     template: "%s | NK Plastics",
   },
   description:
-    "Recycled LDPE, HDPE & PP granules and PP, HDPE & ABS grinding from MIDC Supa, Ahmednagar. We also buy industrial plastic scrap. Since 2005.",
+    "Recycled LDPE, HDPE & PP granules and PP, HDPE & ABS grinding from MIDC Supa, Ahilyanagar. We also buy industrial plastic scrap. Since 2005.",
   alternates: { canonical: "/" },
   openGraph: {
     siteName: "NK Plastics",
@@ -71,7 +71,7 @@ const business = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={`${archivo.variable} ${plexMono.variable}`}>
+    <html lang="en-IN" className={`${sans.variable} ${plexMono.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-ink focus:p-3 focus:text-paper">

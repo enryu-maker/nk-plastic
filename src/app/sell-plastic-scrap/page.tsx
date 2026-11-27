@@ -3,9 +3,9 @@ import EnquiryForm from "@/components/EnquiryForm";
 import { biz } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Sell Plastic Scrap in Ahmednagar — LDPE, HDPE, PP & ABS",
+  title: "Sell Plastic Scrap in Ahilyanagar — LDPE, HDPE, PP & ABS",
   description:
-    "NK Plastics buys industrial plastic scrap and moulding rejects — LDPE film, HDPE, PP and ABS — at MIDC Supa, Ahmednagar. Send photos on WhatsApp for a rate.",
+    "NK Plastics buys industrial plastic scrap and moulding rejects — LDPE film, HDPE, PP and ABS — at MIDC Supa, Ahilyanagar. Send photos on WhatsApp for a rate.",
   alternates: { canonical: "/sell-plastic-scrap" },
 };
 

@@ -30,7 +30,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-rule bg-paper/95 backdrop-blur-sm">
       <div className="hidden border-b border-rule md:block">
         <div className="wrap flex h-8 items-center justify-between label !text-[0.7rem]">
-          <span>MIDC Supa, Ahmednagar · Since {biz.since}</span>
+          <span>MIDC Supa, Ahilyanagar · Since {biz.since}</span>
           <span>GSTIN {biz.gstin} · {biz.hours}</span>
         </div>
       </div>
@@ -80,9 +80,9 @@ export function SiteFooter() {
     <footer className="mt-24 border-t border-ink bg-paper-2">
       <div className="wrap grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="text-2xl font-bold [font-stretch:82%]">NK Plastics</p>
+          <p className="text-2xl font-bold">NK Plastics</p>
           <p className="mt-3 max-w-sm text-ink-2">
-            Recycled plastic granules, grinding and scrap trading from MIDC Supa, Ahmednagar. Working with Maharashtra&rsquo;s
+            Recycled plastic granules, grinding and scrap trading from MIDC Supa, Ahilyanagar. Working with Maharashtra&rsquo;s
             processors since {biz.since}.
           </p>
           <address className="mt-6 not-italic leading-relaxed">

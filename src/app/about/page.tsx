@@ -7,7 +7,7 @@ import { biz } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us — Plastic Recycling at MIDC Supa since 2005",
   description:
-    "NK Plastics has recycled industrial plastic at MIDC Supa, Tal. Parner, Ahmednagar since 2005 — granule production, plastic grinding and scrap trading for Maharashtra's processors.",
+    "NK Plastics has recycled industrial plastic at MIDC Supa, Tal. Parner, Ahilyanagar since 2005 — granule production, plastic grinding and scrap trading for Maharashtra's processors.",
   alternates: { canonical: "/about" },
 };
 
@@ -38,7 +38,7 @@ export default function About() {
           sizes="(min-width: 1216px) 1152px, 100vw"
           className="aspect-[21/9] w-full border border-ink object-cover"
         />
-        <figcaption className="label mt-2">Our storage sheds at MIDC Supa, Tal. Parner, Ahmednagar</figcaption>
+        <figcaption className="label mt-2">Our storage sheds at MIDC Supa, Tal. Parner, Ahilyanagar</figcaption>
       </figure>
 
       <section className="wrap grid gap-10 pt-20 md:grid-cols-12">
@@ -48,6 +48,7 @@ export default function About() {
             ["Trade name", biz.name],
             ["Established", String(biz.since)],
             ["GSTIN", biz.gstin],
+            ["District", "Ahilyanagar (formerly Ahmednagar)"],
             ["State", "Maharashtra (code 27)"],
             ["Address", `${biz.street}, ${biz.city}, ${biz.region} ${biz.pin}`],
             ["Hours", biz.hours],
@@ -62,7 +63,7 @@ export default function About() {
 
       <section className="wrap pt-20">
         <div className="flex flex-col justify-between gap-6 border border-ink p-6 md:flex-row md:items-center md:p-10">
-          <p className="max-w-xl text-2xl font-semibold [font-stretch:85%]">Want to see the material before you order? Come and visit, or ask for a sample.</p>
+          <p className="max-w-xl text-2xl font-semibold">Want to see the material before you order? Come and visit, or ask for a sample.</p>
           <Link href="/contact" className="btn border-leaf bg-leaf text-paper hover:border-ink hover:bg-ink">Get in touch</Link>
         </div>
       </section>

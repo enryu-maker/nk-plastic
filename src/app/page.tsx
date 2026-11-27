@@ -42,9 +42,9 @@ export default function Home() {
       {/* Hero */}
       <section className="wrap grid gap-10 pt-10 pb-14 md:grid-cols-12 md:pt-16 md:pb-20">
         <div className="md:col-span-6 md:pt-6">
-          <p className="label">Recycled polymers · MIDC Supa, Ahmednagar</p>
+          <p className="label">Recycled polymers · MIDC Supa, Ahilyanagar</p>
           <h1 className="mt-5 text-[2.6rem] sm:text-6xl lg:text-[4.4rem]">
-            Recycled plastic granules and grinding, made in Ahmednagar.
+            Recycled plastic granules and grinding, made in Ahilyanagar.
           </h1>
           <p className="mt-6 max-w-[34rem] text-lg text-ink-2">
             We buy industrial plastic scrap, sort it, grind it and turn it into LDPE, HDPE and PP granules for moulders and
@@ -112,7 +112,7 @@ export default function Home() {
                 className="group grid grid-cols-[auto_1fr_auto] items-center gap-5 py-5 transition-colors hover:bg-paper-2 md:grid-cols-[auto_2fr_1fr_3fr_auto] md:gap-8 md:px-3"
               >
                 <span className="text-leaf"><ResinMark code={p.code} short={p.short} size={48} /></span>
-                <span className="text-xl font-semibold [font-stretch:85%] md:text-2xl">{p.name}</span>
+                <span className="text-xl font-semibold md:text-2xl">{p.name}</span>
                 <span className="label hidden md:block">{p.kind}</span>
                 <span className="hidden text-ink-2 md:block">{p.uses.slice(0, 3).join(" · ")}</span>
                 <span aria-hidden className="text-xl transition-transform group-hover:translate-x-1">→</span>
